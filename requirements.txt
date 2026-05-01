@@ -1,0 +1,4 @@
+faster-whisper>=1.0.0
+deep-translator>=1.11.4
+subliminal>=2.2.1
+yt-dlp>=2025.1.15

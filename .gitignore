@@ -1,0 +1,16 @@
+.subforge/
+To Sub/*
+!To Sub/.gitkeep
+Video/*
+!Video/.gitkeep
+Subtitles srt/*
+!Subtitles srt/.gitkeep
+Subbed/*
+!Subbed/.gitkeep
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.temp
+Thumbs.db
+desktop.ini
